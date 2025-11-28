@@ -1,0 +1,1836 @@
+[
+  {
+    "method": "POST",
+    "url": "https://conduit-api.bondaracademy.com/api/users/login",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "POST"
+      },
+      {
+        "name": ":path",
+        "value": "/api/users/login"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "content-length",
+        "value": "65"
+      },
+      {
+        "name": "content-type",
+        "value": "application/json"
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {
+      "user": {
+        "email": "youtubeuser@test.com",
+        "password": "Welcome111"
+      }
+    },
+    "responseBody": {
+      "user": {
+        "email": "YouTubeUser@test.com",
+        "username": "YouTubeUser",
+        "bio": null,
+        "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+        "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles?limit=10&offset=0",
+    "status": -1,
+    "requestHeaders": [
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "Authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "Referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "Accept-Language",
+        "value": "en-US"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "User-Agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      },
+      {
+        "name": "Accept",
+        "value": "application/json, text/plain, */*"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {}
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/tags",
+    "status": -1,
+    "requestHeaders": [
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "Authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "Referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "Accept-Language",
+        "value": "en-US"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "User-Agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      },
+      {
+        "name": "Accept",
+        "value": "application/json, text/plain, */*"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {}
+  },
+  {
+    "method": "POST",
+    "url": "https://conduit-api.bondaracademy.com/api/articles/",
+    "status": 201,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "POST"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles/"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "content-length",
+        "value": "145"
+      },
+      {
+        "name": "content-type",
+        "value": "application/json"
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {
+      "article": {
+        "title": "Playwright is awesome",
+        "description": "About the Playwright",
+        "body": "We like to use playwright for automation",
+        "tagList": []
+      }
+    },
+    "responseBody": {
+      "article": {
+        "slug": "Playwright-is-awesome-27226",
+        "title": "Playwright is awesome",
+        "description": "About the Playwright",
+        "body": "We like to use playwright for automation",
+        "tagList": [],
+        "createdAt": "2025-10-28T08:08:34.330Z",
+        "updatedAt": "2025-10-28T08:08:34.330Z",
+        "favorited": false,
+        "favoritesCount": 0,
+        "author": {
+          "username": "YouTubeUser",
+          "bio": null,
+          "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+          "following": false
+        }
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles/Playwright-is-awesome-27226",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles/Playwright-is-awesome-27226"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "article": {
+        "slug": "Playwright-is-awesome-27226",
+        "title": "Playwright is awesome",
+        "description": "About the Playwright",
+        "body": "We like to use playwright for automation",
+        "tagList": [],
+        "createdAt": "2025-10-28T08:08:34.330Z",
+        "updatedAt": "2025-10-28T08:08:34.330Z",
+        "favorited": false,
+        "favoritesCount": 0,
+        "author": {
+          "username": "YouTubeUser",
+          "bio": null,
+          "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+          "following": false
+        }
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles/Playwright-is-awesome-27226/comments",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles/Playwright-is-awesome-27226/comments"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "comments": []
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles?limit=10&offset=0",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles?limit=10&offset=0"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "articles": [
+        {
+          "slug": "Playwright-is-awesome-27226",
+          "title": "Playwright is awesome",
+          "description": "About the Playwright",
+          "body": "We like to use playwright for automation",
+          "tagList": [],
+          "createdAt": "2025-10-28T08:08:34.330Z",
+          "updatedAt": "2025-10-28T08:08:34.330Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Case-Sensitive-Title-TEST-test-Test-1758629912324-27226",
+          "title": "Case Sensitive Title TEST test Test 1758629912324",
+          "description": "UPPERCASE lowercase MixedCase",
+          "body": "Testing case sensitivity in article content: API api Api",
+          "tagList": [
+            "UPPERCASE",
+            "lowercase",
+            "CaseTest"
+          ],
+          "createdAt": "2025-09-23T12:18:32.646Z",
+          "updatedAt": "2025-09-23T12:18:32.646Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Duplicate-Title-Test-1758629908078-27226",
+          "title": "Duplicate Title Test 1758629908078",
+          "description": "First article with this title",
+          "body": "Testing duplicate title handling",
+          "tagList": [
+            "duplicate-test"
+          ],
+          "createdAt": "2025-09-23T12:18:28.376Z",
+          "updatedAt": "2025-09-23T12:18:28.376Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Unicode-Test-emojis-1758629905890-27226",
+          "title": "Unicode Test 你好世界 🌍 émojis 1758629905890",
+          "description": "Special chars: <>&\"'\\/ 中文测试 🚀🎉",
+          "body": "Body with unicode: áéíóú àèìòù äëïöü çñß ¿¡ €£¥ 日本語 한국어 العربية 🎯",
+          "tagList": [
+            "Unicode",
+            "special-chars",
+            "中文标签",
+            "émoji🎉"
+          ],
+          "createdAt": "2025-09-23T12:18:26.208Z",
+          "updatedAt": "2025-09-23T12:18:26.208Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Data-Integrity-Test-1758629892250-27226",
+          "title": "Data Integrity Test 1758629892250",
+          "description": "Testing data consistency across operations",
+          "body": "This article validates that data remains consistent across create, read, and delete operations.",
+          "tagList": [
+            "testing",
+            "validation",
+            "integrity"
+          ],
+          "createdAt": "2025-09-23T12:18:12.569Z",
+          "updatedAt": "2025-09-23T12:18:12.569Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Article-with-multiple-tags-1758629886708-27226",
+          "title": "Article with multiple tags 1758629886708",
+          "description": "Testing article with multiple tags",
+          "body": "This article tests multiple tags functionality",
+          "tagList": [
+            "Tag1",
+            "tag2",
+            "Tag3"
+          ],
+          "createdAt": "2025-09-23T12:18:07.023Z",
+          "updatedAt": "2025-09-23T12:18:07.023Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Article-with-single-tag-1758629886215-27226",
+          "title": "Article with single tag 1758629886215",
+          "description": "Testing article with single tag",
+          "body": "This article tests single tag functionality",
+          "tagList": [
+            "single"
+          ],
+          "createdAt": "2025-09-23T12:18:06.522Z",
+          "updatedAt": "2025-09-23T12:18:06.522Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Duplicate-Title-Test-1758627631616-27226",
+          "title": "Duplicate Title Test 1758627631616",
+          "description": "First article with this title",
+          "body": "First article body content",
+          "tagList": [
+            "first",
+            "duplicate-test"
+          ],
+          "createdAt": "2025-09-23T11:40:31.929Z",
+          "updatedAt": "2025-09-23T11:40:31.929Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "hhj-27226",
+          "title": "hhj",
+          "description": "jkbhhj",
+          "body": "jkhj",
+          "tagList": [],
+          "createdAt": "2025-09-23T11:30:13.369Z",
+          "updatedAt": "2025-09-23T11:30:13.369Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Auth-Test-Article-1758559931483-27226",
+          "title": "Auth Test Article 1758559931483",
+          "description": "Article for auth testing",
+          "body": "This article will test unauthorized updates",
+          "tagList": [
+            "auth-test"
+          ],
+          "createdAt": "2025-09-22T16:52:11.723Z",
+          "updatedAt": "2025-09-22T16:52:11.723Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        }
+      ],
+      "articlesCount": 49
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/tags",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/tags"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "tags": [
+        "Test",
+        "testing",
+        "Tag1",
+        "automation",
+        "API",
+        "tag2",
+        "Tag3",
+        "Git",
+        "copilot",
+        "Updated"
+      ]
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles?limit=10&offset=0",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles?limit=10&offset=0"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "if-none-match",
+        "value": "W/\"1318-zhP76dpXYQqga9DlsyhqGykwfk8\""
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "articles": [
+        {
+          "slug": "Playwright-is-awesome-27226",
+          "title": "Playwright is awesome",
+          "description": "About the Playwright",
+          "body": "We like to use playwright for automation",
+          "tagList": [],
+          "createdAt": "2025-10-28T08:08:34.330Z",
+          "updatedAt": "2025-10-28T08:08:34.330Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Case-Sensitive-Title-TEST-test-Test-1758629912324-27226",
+          "title": "Case Sensitive Title TEST test Test 1758629912324",
+          "description": "UPPERCASE lowercase MixedCase",
+          "body": "Testing case sensitivity in article content: API api Api",
+          "tagList": [
+            "UPPERCASE",
+            "lowercase",
+            "CaseTest"
+          ],
+          "createdAt": "2025-09-23T12:18:32.646Z",
+          "updatedAt": "2025-09-23T12:18:32.646Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Duplicate-Title-Test-1758629908078-27226",
+          "title": "Duplicate Title Test 1758629908078",
+          "description": "First article with this title",
+          "body": "Testing duplicate title handling",
+          "tagList": [
+            "duplicate-test"
+          ],
+          "createdAt": "2025-09-23T12:18:28.376Z",
+          "updatedAt": "2025-09-23T12:18:28.376Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Unicode-Test-emojis-1758629905890-27226",
+          "title": "Unicode Test 你好世界 🌍 émojis 1758629905890",
+          "description": "Special chars: <>&\"'\\/ 中文测试 🚀🎉",
+          "body": "Body with unicode: áéíóú àèìòù äëïöü çñß ¿¡ €£¥ 日本語 한국어 العربية 🎯",
+          "tagList": [
+            "Unicode",
+            "special-chars",
+            "中文标签",
+            "émoji🎉"
+          ],
+          "createdAt": "2025-09-23T12:18:26.208Z",
+          "updatedAt": "2025-09-23T12:18:26.208Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Data-Integrity-Test-1758629892250-27226",
+          "title": "Data Integrity Test 1758629892250",
+          "description": "Testing data consistency across operations",
+          "body": "This article validates that data remains consistent across create, read, and delete operations.",
+          "tagList": [
+            "testing",
+            "validation",
+            "integrity"
+          ],
+          "createdAt": "2025-09-23T12:18:12.569Z",
+          "updatedAt": "2025-09-23T12:18:12.569Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Article-with-multiple-tags-1758629886708-27226",
+          "title": "Article with multiple tags 1758629886708",
+          "description": "Testing article with multiple tags",
+          "body": "This article tests multiple tags functionality",
+          "tagList": [
+            "Tag1",
+            "tag2",
+            "Tag3"
+          ],
+          "createdAt": "2025-09-23T12:18:07.023Z",
+          "updatedAt": "2025-09-23T12:18:07.023Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Article-with-single-tag-1758629886215-27226",
+          "title": "Article with single tag 1758629886215",
+          "description": "Testing article with single tag",
+          "body": "This article tests single tag functionality",
+          "tagList": [
+            "single"
+          ],
+          "createdAt": "2025-09-23T12:18:06.522Z",
+          "updatedAt": "2025-09-23T12:18:06.522Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Duplicate-Title-Test-1758627631616-27226",
+          "title": "Duplicate Title Test 1758627631616",
+          "description": "First article with this title",
+          "body": "First article body content",
+          "tagList": [
+            "first",
+            "duplicate-test"
+          ],
+          "createdAt": "2025-09-23T11:40:31.929Z",
+          "updatedAt": "2025-09-23T11:40:31.929Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "hhj-27226",
+          "title": "hhj",
+          "description": "jkbhhj",
+          "body": "jkhj",
+          "tagList": [],
+          "createdAt": "2025-09-23T11:30:13.369Z",
+          "updatedAt": "2025-09-23T11:30:13.369Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Auth-Test-Article-1758559931483-27226",
+          "title": "Auth Test Article 1758559931483",
+          "description": "Article for auth testing",
+          "body": "This article will test unauthorized updates",
+          "tagList": [
+            "auth-test"
+          ],
+          "createdAt": "2025-09-22T16:52:11.723Z",
+          "updatedAt": "2025-09-22T16:52:11.723Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        }
+      ],
+      "articlesCount": 49
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles/Playwright-is-awesome-27226",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles/Playwright-is-awesome-27226"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "if-none-match",
+        "value": "W/\"1b3-Mn8PXX6fna+LQnR9zOtnOMHOpNs\""
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "article": {
+        "slug": "Playwright-is-awesome-27226",
+        "title": "Playwright is awesome",
+        "description": "About the Playwright",
+        "body": "We like to use playwright for automation",
+        "tagList": [],
+        "createdAt": "2025-10-28T08:08:34.330Z",
+        "updatedAt": "2025-10-28T08:08:34.330Z",
+        "favorited": false,
+        "favoritesCount": 0,
+        "author": {
+          "username": "YouTubeUser",
+          "bio": null,
+          "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+          "following": false
+        }
+      }
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles/Playwright-is-awesome-27226/comments",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles/Playwright-is-awesome-27226/comments"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "if-none-match",
+        "value": "W/\"f-DSK3s7cPAqrq+537gdA1gy8XGx8\""
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "comments": []
+    }
+  },
+  {
+    "method": "DELETE",
+    "url": "https://conduit-api.bondaracademy.com/api/articles/Playwright-is-awesome-27226",
+    "status": 204,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "DELETE"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles/Playwright-is-awesome-27226"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {}
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles?limit=10&offset=0",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/articles?limit=10&offset=0"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "if-none-match",
+        "value": "W/\"1318-zhP76dpXYQqga9DlsyhqGykwfk8\""
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "articles": [
+        {
+          "slug": "Case-Sensitive-Title-TEST-test-Test-1758629912324-27226",
+          "title": "Case Sensitive Title TEST test Test 1758629912324",
+          "description": "UPPERCASE lowercase MixedCase",
+          "body": "Testing case sensitivity in article content: API api Api",
+          "tagList": [
+            "UPPERCASE",
+            "lowercase",
+            "CaseTest"
+          ],
+          "createdAt": "2025-09-23T12:18:32.646Z",
+          "updatedAt": "2025-09-23T12:18:32.646Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Duplicate-Title-Test-1758629908078-27226",
+          "title": "Duplicate Title Test 1758629908078",
+          "description": "First article with this title",
+          "body": "Testing duplicate title handling",
+          "tagList": [
+            "duplicate-test"
+          ],
+          "createdAt": "2025-09-23T12:18:28.376Z",
+          "updatedAt": "2025-09-23T12:18:28.376Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Unicode-Test-emojis-1758629905890-27226",
+          "title": "Unicode Test 你好世界 🌍 émojis 1758629905890",
+          "description": "Special chars: <>&\"'\\/ 中文测试 🚀🎉",
+          "body": "Body with unicode: áéíóú àèìòù äëïöü çñß ¿¡ €£¥ 日本語 한국어 العربية 🎯",
+          "tagList": [
+            "Unicode",
+            "special-chars",
+            "中文标签",
+            "émoji🎉"
+          ],
+          "createdAt": "2025-09-23T12:18:26.208Z",
+          "updatedAt": "2025-09-23T12:18:26.208Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Data-Integrity-Test-1758629892250-27226",
+          "title": "Data Integrity Test 1758629892250",
+          "description": "Testing data consistency across operations",
+          "body": "This article validates that data remains consistent across create, read, and delete operations.",
+          "tagList": [
+            "testing",
+            "validation",
+            "integrity"
+          ],
+          "createdAt": "2025-09-23T12:18:12.569Z",
+          "updatedAt": "2025-09-23T12:18:12.569Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Article-with-multiple-tags-1758629886708-27226",
+          "title": "Article with multiple tags 1758629886708",
+          "description": "Testing article with multiple tags",
+          "body": "This article tests multiple tags functionality",
+          "tagList": [
+            "Tag1",
+            "tag2",
+            "Tag3"
+          ],
+          "createdAt": "2025-09-23T12:18:07.023Z",
+          "updatedAt": "2025-09-23T12:18:07.023Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Article-with-single-tag-1758629886215-27226",
+          "title": "Article with single tag 1758629886215",
+          "description": "Testing article with single tag",
+          "body": "This article tests single tag functionality",
+          "tagList": [
+            "single"
+          ],
+          "createdAt": "2025-09-23T12:18:06.522Z",
+          "updatedAt": "2025-09-23T12:18:06.522Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Duplicate-Title-Test-1758627631616-27226",
+          "title": "Duplicate Title Test 1758627631616",
+          "description": "First article with this title",
+          "body": "First article body content",
+          "tagList": [
+            "first",
+            "duplicate-test"
+          ],
+          "createdAt": "2025-09-23T11:40:31.929Z",
+          "updatedAt": "2025-09-23T11:40:31.929Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "hhj-27226",
+          "title": "hhj",
+          "description": "jkbhhj",
+          "body": "jkhj",
+          "tagList": [],
+          "createdAt": "2025-09-23T11:30:13.369Z",
+          "updatedAt": "2025-09-23T11:30:13.369Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Auth-Test-Article-1758559931483-27226",
+          "title": "Auth Test Article 1758559931483",
+          "description": "Article for auth testing",
+          "body": "This article will test unauthorized updates",
+          "tagList": [
+            "auth-test"
+          ],
+          "createdAt": "2025-09-22T16:52:11.723Z",
+          "updatedAt": "2025-09-22T16:52:11.723Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        },
+        {
+          "slug": "Partial-Update-Test-1758559692809-27226",
+          "title": "Partial Update Test 1758559692809",
+          "description": "Original description",
+          "body": "Original body content",
+          "tagList": [
+            "Test",
+            "original"
+          ],
+          "createdAt": "2025-09-22T16:48:13.030Z",
+          "updatedAt": "2025-09-22T16:48:13.030Z",
+          "favorited": false,
+          "favoritesCount": 0,
+          "author": {
+            "username": "YouTubeUser",
+            "bio": null,
+            "image": "https://conduit-api.bondaracademy.com/images/smiley-cyrus.jpeg",
+            "following": false
+          }
+        }
+      ],
+      "articlesCount": 48
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/tags",
+    "status": 200,
+    "requestHeaders": [
+      {
+        "name": ":authority",
+        "value": "conduit-api.bondaracademy.com"
+      },
+      {
+        "name": ":method",
+        "value": "GET"
+      },
+      {
+        "name": ":path",
+        "value": "/api/tags"
+      },
+      {
+        "name": ":scheme",
+        "value": "https"
+      },
+      {
+        "name": "accept",
+        "value": "application/json, text/plain, */*"
+      },
+      {
+        "name": "accept-encoding",
+        "value": "gzip, deflate, br, zstd"
+      },
+      {
+        "name": "accept-language",
+        "value": "en-US"
+      },
+      {
+        "name": "authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "if-none-match",
+        "value": "W/\"5d-Xzk8Z3kGFV3Wky07cPPh45T02z0\""
+      },
+      {
+        "name": "origin",
+        "value": "https://conduit.bondaracademy.com"
+      },
+      {
+        "name": "priority",
+        "value": "u=1, i"
+      },
+      {
+        "name": "referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "sec-fetch-dest",
+        "value": "empty"
+      },
+      {
+        "name": "sec-fetch-mode",
+        "value": "cors"
+      },
+      {
+        "name": "sec-fetch-site",
+        "value": "same-site"
+      },
+      {
+        "name": "user-agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {
+      "tags": [
+        "Test",
+        "testing",
+        "Tag1",
+        "automation",
+        "API",
+        "tag2",
+        "Tag3",
+        "Git",
+        "copilot",
+        "Updated"
+      ]
+    }
+  },
+  {
+    "method": "GET",
+    "url": "https://conduit-api.bondaracademy.com/api/articles?limit=10&offset=0",
+    "status": -1,
+    "requestHeaders": [
+      {
+        "name": "sec-ch-ua-platform",
+        "value": "\"Windows\""
+      },
+      {
+        "name": "Authorization",
+        "value": "Token eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7ImlkIjoyNzIyNn0sImlhdCI6MTc2MTYzODkxMywiZXhwIjoxNzY2ODIyOTEzfQ.kygxD22RVFdBb5npW3Kv129etjjbxXPIcff-e-F1Uzg"
+      },
+      {
+        "name": "Referer",
+        "value": "https://conduit.bondaracademy.com/"
+      },
+      {
+        "name": "Accept-Language",
+        "value": "en-US"
+      },
+      {
+        "name": "sec-ch-ua",
+        "value": "\"Chromium\";v=\"141\", \"Not?A_Brand\";v=\"8\""
+      },
+      {
+        "name": "sec-ch-ua-mobile",
+        "value": "?0"
+      },
+      {
+        "name": "User-Agent",
+        "value": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/141.0.7390.37 Safari/537.36"
+      },
+      {
+        "name": "Accept",
+        "value": "application/json, text/plain, */*"
+      }
+    ],
+    "requestBody": {},
+    "responseBody": {}
+  }
+]
