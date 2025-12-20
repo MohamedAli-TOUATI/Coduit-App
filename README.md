@@ -5,19 +5,19 @@ This site is stable, supports both UI & API testing, and is ideal for automation
 
 Step 1 — Generate a HAR File
 Playwright can record all browser network activity in a HAR file.
-This HAR file represents everything that happened during your UI test:
+- This HAR file represents everything that happened during your UI test:
 ✔ Requests
 ✔ Responses
 ✔ Payloads
 ✔ Status codes
-Add this configuration when creating a new browser context:
+- Add this configuration when creating a new browser context:
  recordHar: { path: 'output.har', mode: 'minimal' }
 
 Step 2 — Filter the HAR File
 the HAR file has all network activity (what we need and what we don't need).
 To clean this, I create har-converted.js to delete everything what's not needed like headers, cookies and Keeps only API requests/responses.
-run this command : node har-converted.js
-har-cleaned.json will be generated in the root of the project
+- run this command : node har-converted.js
+- har-cleaned.json will be generated in the root of the project
 
 Step 3 — Create Instruction Files
 - create copilot-instructions.md => explain how my custom API testing framework based on the playright is configured.
@@ -28,6 +28,6 @@ so using those instructions will give enough context to AI to explain how to rea
 Step 4 — Use Copilot Chat
 add to the context : 
 har-cleaned.json,  har-processing.instructions.md,  generate-test-from-har.prompt
-Then click run.
-And the Api test will be generated in the root of the project with the name : 
+- Then click run.
+- And the Api test will be generated in the root of the project with the name : 
 article-flow.spec.ts
